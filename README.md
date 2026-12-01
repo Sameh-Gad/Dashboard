@@ -4,6 +4,24 @@ A responsive multi-page admin dashboard built with semantic HTML5 and pure CSS3.
 
 **Live demo:** [dashboard-five-henna-41.vercel.app](https://dashboard-five-henna-41.vercel.app/)
 
+## Project Background
+
+This is a course-based learning project built by following HTML and CSS lessons from Elzero Web School.
+
+The project follows the course material and was completed as part of my practical learning journey. It helped me practice HTML structure, CSS styling, responsive layouts, and frontend fundamentals.
+
+The design is based on the course instructor's project, and I modified it myself. The original design is not mine.
+
+This repository is presented as a learning exercise, not as an original design project.
+
+### What I practiced
+
+- Semantic HTML5 across a multi-page layout
+- A sidebar layout built with Flexbox and CSS Grid
+- Reusable CSS components such as cards, progress bars, tables and forms
+- A small set of hand-written utility classes
+- Responsive design with media queries
+
 ## Screenshots
 
 ![Dashboard overview](https://github.com/user-attachments/assets/28d35621-bd67-47a0-b9c0-a1cb8a68f644)
@@ -56,7 +74,3 @@ Dashboard/
 ├── img/                # images
 └── webfonts/           # Font Awesome font files
 ```
-
-## Credits
-
-Built as part of my frontend learning journey, following the dashboard exercise from [Elzero Web School](https://elzero.org/). The markup and styling are my own implementation.
