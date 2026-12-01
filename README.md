@@ -2,6 +2,14 @@
 
 A responsive multi-page admin dashboard built with semantic HTML5 and pure CSS3. No framework, no build step.
 
+**Live demo:** [dashboard-five-henna-41.vercel.app](https://dashboard-five-henna-41.vercel.app/)
+
+## Screenshots
+
+![Dashboard overview](https://github.com/user-attachments/assets/28d35621-bd67-47a0-b9c0-a1cb8a68f644)
+
+![Projects page](https://github.com/user-attachments/assets/ff9466ff-5a17-4fe3-aa75-c1d6c7c66683)
+
 ## Pages
 
 | Page | File |
