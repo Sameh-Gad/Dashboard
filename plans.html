@@ -14,8 +14,8 @@
   </head>
   <body>
     <div class="page d-flex">
-      <div class="sidebar bg-white p-20 p-relative">
-        <h3 class="p-relative txt-c mt-0">Elzero</h3>
+      <nav class="sidebar bg-white p-20 p-relative" aria-label="Main navigation">
+        <div class="brand p-relative txt-c mt-0">Elzero</div>
         <ul>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="index.html">
@@ -66,12 +66,13 @@
             </a>
           </li>
         </ul>
-      </div>
-      <div class="content w-full">
+      </nav>
+      <main class="content w-full">
         <!-- Start Head -->
-        <div class="head bg-white p-15 between-flex">
+        <header class="head bg-white p-15 between-flex">
           <div class="search p-relative">
-            <input class="p-10" type="search" placeholder="Type A Keyword" />
+            <label class="sr-only" for="site-search">Search the dashboard</label>
+            <input class="p-10" type="search" id="site-search" placeholder="Type A Keyword" />
           </div>
           <div class="icons d-flex align-center">
             <span class="notification p-relative">
@@ -79,7 +80,7 @@
             </span>
             <img decoding="async" src="img/avatar.webp" alt="" />
           </div>
-        </div>
+        </header>
         <!-- End Head -->
         <h1 class="p-relative">Plans</h1>
         <div class="plans-page d-grid m-20 gap-20">
@@ -250,7 +251,7 @@
           </div>
           <!-- End Plan -->
         </div>
-      </div>
+      </main>
     </div>
   </body>
 </html>

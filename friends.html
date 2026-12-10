@@ -14,8 +14,8 @@
   </head>
   <body>
     <div class="page d-flex">
-      <div class="sidebar bg-white p-20 p-relative">
-        <h3 class="p-relative txt-c mt-0">Elzero</h3>
+      <nav class="sidebar bg-white p-20 p-relative" aria-label="Main navigation">
+        <div class="brand p-relative txt-c mt-0">Elzero</div>
         <ul>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="index.html">
@@ -66,12 +66,13 @@
             </a>
           </li>
         </ul>
-      </div>
-      <div class="content w-full">
+      </nav>
+      <main class="content w-full">
         <!-- Start Head -->
-        <div class="head bg-white p-15 between-flex">
+        <header class="head bg-white p-15 between-flex">
           <div class="search p-relative">
-            <input class="p-10" type="search" placeholder="Type A Keyword" />
+            <label class="sr-only" for="site-search">Search the dashboard</label>
+            <input class="p-10" type="search" id="site-search" placeholder="Type A Keyword" />
           </div>
           <div class="icons d-flex align-center">
             <span class="notification p-relative">
@@ -79,9 +80,10 @@
             </span>
             <img decoding="async" src="img/avatar.webp" alt="" />
           </div>
-        </div>
+        </header>
         <!-- End Head -->
         <h1 class="p-relative">Friends</h1>
+        <h2 class="sr-only">All friends</h2>
         <div class="friends-page d-grid m-20 gap-20">
           <div class="friend bg-white rad-6 p-20 p-relative">
             <div class="contact">
@@ -90,7 +92,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h4 class="m-0">Ahmed Nasser</h4>
+              <h3 class="m-0">Ahmed Nasser</h3>
               <p class="c-grey fs-13 mt-5 mb-0">JavaScript Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -123,7 +125,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h4 class="m-0">Omar Fathy</h4>
+              <h3 class="m-0">Omar Fathy</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Cloud Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -155,7 +157,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h4 class="m-0">Omar Ahmed</h4>
+              <h3 class="m-0">Omar Ahmed</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Mobile Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -187,7 +189,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h4 class="m-0">Shady Nabil</h4>
+              <h3 class="m-0">Shady Nabil</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Back-End Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -219,7 +221,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h4 class="m-0">Mohamed Ibrahim</h4>
+              <h3 class="m-0">Mohamed Ibrahim</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Algorithm Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -251,7 +253,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h4 class="m-0">Amr Hendawy</h4>
+              <h3 class="m-0">Amr Hendawy</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Back-End Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -283,7 +285,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h4 class="m-0">Mahmoud Adel</h4>
+              <h3 class="m-0">Mahmoud Adel</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Cloud Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -315,7 +317,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h4 class="m-0">Ahmed Abuzaid</h4>
+              <h3 class="m-0">Ahmed Abuzaid</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Content Creator</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -348,7 +350,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h4 class="m-0">Gareeb Elshiekh</h4>
+              <h3 class="m-0">Gareeb Elshiekh</h3>
               <p class="c-grey fs-13 mt-5 mb-0">JavaScript Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -381,7 +383,7 @@
             </div>
             <div class="txt-c">
               <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h4 class="m-0">Hamza</h4>
+              <h3 class="m-0">Hamza</h3>
               <p class="c-grey fs-13 mt-5 mb-0">Front-End Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
@@ -407,7 +409,7 @@
             </div>
           </div>
         </div>
-      </div>
+      </main>
     </div>
   </body>
 </html>

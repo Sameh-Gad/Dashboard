@@ -13,8 +13,8 @@
   </head>
   <body>
     <div class="page d-flex">
-      <div class="sidebar bg-white p-20 p-relative">
-        <h3 class="p-relative txt-c mt-0">Elzero</h3>
+      <nav class="sidebar bg-white p-20 p-relative" aria-label="Main navigation">
+        <div class="brand p-relative txt-c mt-0">Elzero</div>
         <ul>
           <li>
             <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="index.html">
@@ -65,12 +65,13 @@
             </a>
           </li>
         </ul>
-      </div>
-      <div class="content w-full">
+      </nav>
+      <main class="content w-full">
         <!-- Start Head -->
-        <div class="head bg-white p-15 between-flex">
+        <header class="head bg-white p-15 between-flex">
           <div class="search p-relative">
-            <input class="p-10" type="search" placeholder="Type A Keyword" />
+            <label class="sr-only" for="site-search">Search the dashboard</label>
+            <input class="p-10" type="search" id="site-search" placeholder="Type A Keyword" />
           </div>
           <div class="icons d-flex align-center">
             <span class="notification p-relative">
@@ -78,7 +79,7 @@
             </span>
             <img decoding="async" src="img/avatar.webp" alt="" />
           </div>
-        </div>
+        </header>
         <!-- End Head -->
         <h1 class="p-relative">Dashboard</h1>
         <div class="wrapper d-grid gap-20">
@@ -105,8 +106,10 @@
             <h2 class="mt-0 mb-10">Quick Draft</h2>
             <p class="mt-0 mb-20 c-grey fs-15">Write A Draft For Your Ideas</p>
             <form>
-              <input class="d-block mb-20 w-full p-10 b-none bg-eee rad-6" type="text" placeholder="Title" />
-              <textarea class="d-block mb-20 w-full p-10 b-none bg-eee rad-6" placeholder="Your Thought"></textarea>
+              <label class="sr-only" for="draft-title">Draft title</label>
+              <input class="d-block mb-20 w-full p-10 b-none bg-eee rad-6" type="text" id="draft-title" placeholder="Title" />
+              <label class="sr-only" for="draft-thought">Draft content</label>
+              <textarea class="d-block mb-20 w-full p-10 b-none bg-eee rad-6" id="draft-thought" placeholder="Your Thought"></textarea>
               <input class="save d-block fs-14 bg-blue c-white b-none w-fit btn-shape" type="submit" value="Save" />
             </form>
           </div>
@@ -467,7 +470,7 @@
         <!-- Start Projects Table -->
         <div class="projects p-20 bg-white rad-10 m-20">
           <h2 class="mt-0 mb-20">Projects</h2>
-          <div class="responsive-table">
+          <div class="responsive-table" tabindex="0" role="region" aria-label="Projects table, scrollable">
             <table class="fs-15 w-full">
               <thead>
                 <tr>
@@ -558,7 +561,7 @@
           </div>
         </div>
         <!-- End Projects Table -->
-      </div>
+      </main>
     </div>
   </body>
 </html>
