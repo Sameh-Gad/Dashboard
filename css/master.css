@@ -4,7 +4,7 @@
   --orange-color: #f59e0b;
   --green-color: #22c55e;
   --red-color: #f44336;
-  --grey-color: #888;
+  --grey-color: #6b6b6b;
   --white-color:white;
   --theE-color:#eee;
   --border: 1px solid #eee;
@@ -17,7 +17,14 @@ body {
   font-family: "Open Sans", sans-serif;
   margin: 0;
 }
-*:focus {outline: none;}
+:focus-visible {
+  outline: 3px solid var(--blue-color);
+  outline-offset: 2px;
+}
+/* Mouse users keep the clean look; keyboard users always get a ring. */
+:focus:not(:focus-visible) {
+  outline: none;
+}
 a {text-decoration: none;}
 ul {
   list-style: none;
@@ -42,21 +49,25 @@ ul {
   width: 250px;
   box-shadow: 0 0 10px #ddd;
 }
-.sidebar > h3 { margin-bottom: 50px;}
-.sidebar > h3::before,
-.sidebar > h3::after {
+.sidebar > .brand {
+  margin-bottom: 50px;
+  font-size: 1.17em;
+  font-weight: 700;
+}
+.sidebar > .brand::before,
+.sidebar > .brand::after {
   content: "";
   background-color: black;
   transform: translateX(-50%);
   position: absolute;
   left: 50%;
 }
-.sidebar > h3::before {
+.sidebar > .brand::before {
   width: 80px;
   height: 2px;
   bottom: -20px;
 }
-.sidebar > h3::after {
+.sidebar > .brand::after {
   bottom: -29px;
   width: 12px;
   height: 12px;
@@ -78,12 +89,12 @@ ul {
     width: 58px;
     padding: 10px;
   }
-  .sidebar > h3 {
+  .sidebar > .brand {
     font-size: 13px;
     margin-bottom: 15px;
   }
-  .sidebar > h3::before,
-  .sidebar > h3::after {
+  .sidebar > .brand::before,
+  .sidebar > .brand::after {
     display: none;
   }
 }
@@ -400,6 +411,10 @@ height: 10px;
 /* End Social Media */
 /* Start Projects Table */
 .projects .responsive-table { overflow-x: auto;}
+.projects .responsive-table:focus-visible {
+  outline: 3px solid var(--blue-color);
+  outline-offset: 2px;
+}
 .projects table {
   min-width: 1000px;
   border-spacing: 0;
@@ -555,7 +570,19 @@ height: 10px;
 }
 .toggle-checkbox {
   appearance: none;
-  display: none;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.toggle-checkbox:focus-visible + .toggle-switch {
+  outline: 3px solid var(--blue-color);
+  outline-offset: 3px;
 }
 .toggle-switch {
   background-color: #ccc;
@@ -700,22 +727,24 @@ height: 10px;
   right: 10px;
   top: 10px;
 }
-.projects-page .project h4 {font-weight: normal;}
+.projects-page .project h3 {font-weight: normal; font-size: 1em;}
+.courses-page .course h3,
+.friends-page .friend h3 {font-size: 1em;}
 .projects-page .project .team {
   position: relative;
   min-height: 80px;
 }
-.projects-page .project .team a {
+.projects-page .project .team span {
   position: absolute;
   left: 0;
   bottom: 0;
 }
 /*     */
-.projects-page .project .team a:nth-child(2) {left: 25px;}
-.projects-page .project .team a:nth-child(3) {left: 50px;}
-.projects-page .project .team a:nth-child(4) {left: 75px;}
-.projects-page .project .team a:nth-child(5) {left: 100px;}
-.projects-page .project .team a:hover {z-index: 1000;}
+.projects-page .project .team span:nth-child(2) {left: 25px;}
+.projects-page .project .team span:nth-child(3) {left: 50px;}
+.projects-page .project .team span:nth-child(4) {left: 75px;}
+.projects-page .project .team span:nth-child(5) {left: 100px;}
+.projects-page .project .team span:hover {z-index: 1000;}
 .projects-page .project .team img {
   width: 40px;
   height: 40px;

@@ -10,7 +10,7 @@ This project is based on the original HTML/CSS project provided by Elzero Web Sc
 
 ### What I practiced
 
-- Semantic HTML5 across a multi-page layout
+- Semantic HTML5 across a multi-page layout, with `nav`, `main` and `header` landmarks on every page
 - A sidebar layout built with Flexbox and CSS Grid
 - Reusable CSS components such as cards, progress bars, tables and forms
 - A small set of hand-written utility classes
@@ -41,6 +41,18 @@ This project is based on the original HTML/CSS project provided by Elzero Web Sc
 - **Reusable widgets:** statistic cards, progress bars, tables, ticket statistics, news and task lists, and settings forms.
 - **Utility classes:** a small hand-written helper stylesheet (`framework.css`) for spacing, colours and layout.
 - **Small and dependency free:** open `index.html` and it works.
+
+## Accessibility
+
+Checked with axe-core on all eight pages, plus a keyboard-only pass and a screen-size pass at 375 / 768 / 1024 px.
+
+- **Landmarks:** every page has `nav` for the sidebar, `main` for the content and `header` for the top bar.
+- **Keyboard:** a `:focus-visible` ring everywhere, the settings and profile switches stay in the tab order (visually hidden, not `display:none`), and the wide projects table is a focusable scroll region.
+- **Forms:** the search field, the quick-draft fields, the close-message box and the social username fields all have accessible names.
+- **Structure:** one `h1` per page, then `h2`/`h3` with no skipped levels; the sidebar brand is no longer a heading above the `h1`.
+- **Links:** the 33 empty project-team links that went nowhere were removed, which also removed 33 dead tab stops.
+
+Known limitations, left alone on purpose: white text on the blue, orange and green chips is below AA, which is a palette decision rather than a bug.
 
 ## Tech stack
 
