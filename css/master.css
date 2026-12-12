@@ -110,19 +110,36 @@ ol {
   font-size: 14px;
   margin-left: 10px;
 }
-@media (max-width: 767px) {
+@media (max-width: 768px) {
+  .page { flex-direction: column; }
   .sidebar {
-    width: 58px;
+    width: 100%;
     padding: 10px;
   }
   .sidebar > .brand {
     font-size: 13px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
   }
   .sidebar > .brand::before,
   .sidebar > .brand::after {
     display: none;
   }
+  .sidebar nav ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .sidebar ul li a {
+    margin-bottom: 0;
+    padding: 8px 4px;
+  }
+  .sidebar ul li a span {
+    font-size: 13px;
+    margin-left: 5px;
+  }
+}
+@media (min-width: 560px) and (max-width: 768px) {
+  .sidebar nav ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 /* End Sidebar */
 /* Start Content */
