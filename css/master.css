@@ -243,14 +243,6 @@ height: 10px;
   resize: none;
   min-height: 180px;
 }
-.quick-draft .save {
-  margin-left: auto;
-  transition: var(--main-transition);
-  cursor: pointer;
-}
-.quick-draft .save:hover {
-  background-color: var(--blue-alt-color);
-}
 /* End Quick Draft Widget */
 /* Start Targets */
 .targets .target-row .icon {
@@ -407,7 +399,6 @@ height: 10px;
   width: 52px;
   transition: var(--main-transition);
 }
-.social-media .box i:hover { transform: rotate(5deg);}
 .social-media .twitter {
   background-color: rgb(29 161 242 / 20%);
   color: #1da1f2;
@@ -831,21 +822,6 @@ height: 10px;
     gap: 10px;
   }
 }  
-.friends-page .contact {
-  position: absolute;
-  left: 15px;
-  top: 10px;
-}
-.friends-page .contact i {
-  background-color: #eee;
-  padding: 10px 15px;
-  border-radius: 50%;
-  color: #666;
-  font-size: 13px;
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-}
 .friends-page .friend h2 {font-size: 1em;}
 .friends-page .friend .icons {
   border-top: var(--border);
@@ -942,13 +918,9 @@ flex: 1;
   border-bottom: var(--border);
 }
 .plans-page .plan ul li .yes {color: var(--green-color);}
-.plans-page .plan ul li i:not(.yes, .help) {color: var(--red-color);}
+.plans-page .plan ul li i:not(.yes) {color: var(--red-color);}
 .plans-page .plan ul li i:first-child {
   font-size: 18px;
   margin-right: 5px;
-}
-.plans-page .plan ul li .help {
-  color: var(--grey-color);
-  margin-left: auto;
 }
 /* End Plans Page */
