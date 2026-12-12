@@ -12,99 +12,101 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&#038;display=swap" rel="stylesheet" />
   </head>
-  <body>
-    <div class="page d-flex">
-      <div class="sidebar bg-white p-20 p-relative">
-        <h3 class="p-relative txt-c mt-0">Elzero</h3>
+  <body class="page d-flex">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <aside class="sidebar bg-white p-20 p-relative">
+      <a class="brand p-relative txt-c mt-0" href="index.html">Elzero</a>
+      <nav aria-label="Main">
         <ul>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="index.html">
-              <i class="fa-regular fa-chart-bar fa-fw"></i>
+              <i class="fa-regular fa-chart-bar fa-fw" aria-hidden="true"></i>
               <span>Dashboard</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="settings.html">
-              <i class="fa-solid fa-gear fa-fw"></i>
+              <i class="fa-solid fa-gear fa-fw" aria-hidden="true"></i>
               <span>Settings</span>
             </a>
           </li>
           <li>
-            <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="profile.html">
-              <i class="fa-regular fa-user fa-fw"></i>
+            <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="profile.html" aria-current="page">
+              <i class="fa-regular fa-user fa-fw" aria-hidden="true"></i>
               <span>Profile</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="projects.html">
-              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <i class="fa-solid fa-diagram-project fa-fw" aria-hidden="true"></i>
               <span>Projects</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="courses.html">
-              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <i class="fa-solid fa-graduation-cap fa-fw" aria-hidden="true"></i>
               <span>Courses</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="friends.html">
-              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <i class="fa-regular fa-circle-user fa-fw" aria-hidden="true"></i>
               <span>Friends</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="files.html">
-              <i class="fa-regular fa-file fa-fw"></i>
+              <i class="fa-regular fa-file fa-fw" aria-hidden="true"></i>
               <span>Files</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="plans.html">
-              <i class="fa-regular fa-credit-card fa-fw"></i>
+              <i class="fa-regular fa-credit-card fa-fw" aria-hidden="true"></i>
               <span>Plans</span>
             </a>
           </li>
         </ul>
-      </div>
-      <div class="content w-full">
-        <!-- Start Head -->
-        <div class="head bg-white p-15 between-flex">
-          <div class="search p-relative">
-            <input class="p-10" type="search" placeholder="Type A Keyword" />
-          </div>
-          <div class="icons d-flex align-center">
-            <span class="notification p-relative">
-              <i class="fa-regular fa-bell fa-lg"></i>
-            </span>
-            <img decoding="async" src="img/avatar.webp" alt="" />
-          </div>
+      </nav>
+    </aside>
+    <div class="content w-full">
+      <header class="head bg-white p-15 between-flex">
+        <form class="search p-relative" role="search" aria-label="Search the dashboard">
+          <label class="visually-hidden" for="site-search">Search</label>
+          <input class="p-10" id="site-search" type="search" placeholder="Type A Keyword" />
+        </form>
+        <div class="icons d-flex align-center">
+          <span class="notification p-relative" aria-hidden="true">
+            <i class="fa-regular fa-bell fa-lg"></i>
+          </span>
+          <img decoding="async" src="img/avatar.webp" alt="Osama Elzero" width="32" height="32" />
         </div>
-        <!-- End Head -->
+      </header>
+      <main id="main-content">
         <h1 class="p-relative">Profile</h1>
         <div class="profile-page m-20">
           <!-- Start Overview -->
-          <div class="overview bg-white rad-10 d-flex align-center">
+          <section class="overview bg-white rad-10 d-flex align-center" aria-labelledby="profile-name">
             <div class="avatar-box txt-c p-20">
-              <img decoding="async" class="rad-half mb-10" src="img/avatar.webp" alt="" />
-              <h3 class="m-0">Osama Elzero</h3>
+              <img decoding="async" class="rad-half mb-10" src="img/avatar.webp" alt="Osama Elzero" width="120" height="120" />
+              <h2 class="m-0" id="profile-name">Osama Elzero</h2>
               <p class="c-grey mt-10">Level 20</p>
-              <div class="level rad-6 bg-eee p-relative">
+              <div class="level rad-6 bg-eee p-relative" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Progress to the next level">
                 <span style="width: 70%"></span>
               </div>
               <div class="rating mt-10 mb-10">
-                <i class="fa-solid fa-star c-orange fs-13"></i>
-                <i class="fa-solid fa-star c-orange fs-13"></i>
-                <i class="fa-solid fa-star c-orange fs-13"></i>
-                <i class="fa-solid fa-star c-orange fs-13"></i>
-                <i class="fa-solid fa-star c-orange fs-13"></i>
+                <i class="fa-solid fa-star c-orange fs-13" aria-hidden="true"></i>
+                <i class="fa-solid fa-star c-orange fs-13" aria-hidden="true"></i>
+                <i class="fa-solid fa-star c-orange fs-13" aria-hidden="true"></i>
+                <i class="fa-solid fa-star c-orange fs-13" aria-hidden="true"></i>
+                <i class="fa-solid fa-star c-orange fs-13" aria-hidden="true"></i>
               </div>
               <p class="c-grey m-0 fs-13">550 Rating</p>
             </div>
             <div class="info-box w-full txt-c-mobile">
               <!-- Start Information Row -->
               <div class="box p-20 d-flex align-center">
-                <h4 class="c-grey fs-15 m-0 w-full">General Information</h4>
+                <h3 class="c-grey fs-15 m-0 w-full">General Information</h3>
                 <div class="fs-14">
                   <span class="c-grey">Full Name</span>
                   <span>Osama Mohamed</span>
@@ -119,18 +121,18 @@
                 </div>
                 <div class="fs-14">
                   <label>
-                    <input class="toggle-checkbox" type="checkbox" checked />
-                    <div class="toggle-switch"></div>
+                    <input class="toggle-checkbox" type="checkbox" checked aria-label="Show general information" />
+                    <span class="toggle-switch" aria-hidden="true"></span>
                   </label>
                 </div>
               </div>
               <!-- End Information Row -->
               <!-- Start Information Row -->
               <div class="box p-20 d-flex align-center">
-                <h4 class="c-grey w-full fs-15 m-0">Personal Information</h4>
+                <h3 class="c-grey w-full fs-15 m-0">Personal Information</h3>
                 <div class="fs-14">
                   <span class="c-grey">Email:</span>
-                  <span>o@nn.sa</span>
+                  <span>user@example.com</span>
                 </div>
                 <div class="fs-14">
                   <span class="c-grey">Phone:</span>
@@ -142,15 +144,15 @@
                 </div>
                 <div class="fs-14">
                   <label>
-                    <input class="toggle-checkbox" type="checkbox" />
-                    <div class="toggle-switch"></div>
+                    <input class="toggle-checkbox" type="checkbox" aria-label="Show personal information" />
+                    <span class="toggle-switch" aria-hidden="true"></span>
                   </label>
                 </div>
               </div>
               <!-- End Information Row -->
               <!-- Start Information Row -->
               <div class="box p-20 d-flex align-center">
-                <h4 class="c-grey w-full fs-15 m-0">Job Information</h4>
+                <h3 class="c-grey w-full fs-15 m-0">Job Information</h3>
                 <div class="fs-14">
                   <span class="c-grey">Title:</span>
                   <span>Full Stack Developer</span>
@@ -165,15 +167,15 @@
                 </div>
                 <div class="fs-14">
                   <label>
-                    <input class="toggle-checkbox" type="checkbox" checked />
-                    <div class="toggle-switch"></div>
+                    <input class="toggle-checkbox" type="checkbox" checked aria-label="Show job information" />
+                    <span class="toggle-switch" aria-hidden="true"></span>
                   </label>
                 </div>
               </div>
               <!-- End Information Row -->
               <!-- Start Information Row -->
               <div class="box p-20 d-flex align-center">
-                <h4 class="c-grey w-full fs-15 m-0">Billing Information</h4>
+                <h3 class="c-grey w-full fs-15 m-0">Billing Information</h3>
                 <div class="fs-14">
                   <span class="c-grey">Payment Method:</span>
                   <span>Paypal</span>
@@ -188,19 +190,19 @@
                 </div>
                 <div class="fs-14">
                   <label>
-                    <input class="toggle-checkbox" type="checkbox" />
-                    <div class="toggle-switch"></div>
+                    <input class="toggle-checkbox" type="checkbox" aria-label="Show billing information" />
+                    <span class="toggle-switch" aria-hidden="true"></span>
                   </label>
                 </div>
               </div>
               <!-- End Information Row -->
             </div>
-          </div>
+          </section>
           <!-- End Overview -->
           <!-- Start Other Data -->
           <div class="other-data d-flex gap-20">
-            <div class="skills-card p-20 bg-white rad-10 mt-20">
-              <h2 class="mt-0 mb-10">My Skills</h2>
+            <section class="skills-card p-20 bg-white rad-10 mt-20" aria-labelledby="skills-title">
+              <h2 class="mt-0 mb-10" id="skills-title">My Skills</h2>
               <p class="mt-0 mb-20 c-grey fs-15">Complete Skills List</p>
               <ul class="m-0 txt-c-mobile">
                 <li><span>HTML</span><span>Pugjs</span><span>HAML</span></li>
@@ -211,11 +213,11 @@
                 <li><span>PHP</span><span>Laravel</span></li>
                 <li><span>Python</span><span>Django</span></li>
               </ul>
-            </div>
-            <div class="activities p-20 bg-white rad-10 mt-20">
-              <h2 class="mt-0 mb-10">Latest Activities</h2>
+            </section>
+            <section class="activities p-20 bg-white rad-10 mt-20" aria-labelledby="activities-title">
+              <h2 class="mt-0 mb-10" id="activities-title">Latest Activities</h2>
               <p class="mt-0 mb-20 c-grey fs-15">Latest Activities Done By The User</p>
-              <div class="activity d-flex align-center txt-c-mobile">
+              <article class="activity d-flex align-center txt-c-mobile">
                 <img decoding="async" src="img/activity-01.webp" alt="" />
                 <div class="info">
                   <span class="d-block mb-10">Store</span>
@@ -225,8 +227,8 @@
                   <span class="d-block mb-10">18:10</span>
                   <span class="c-grey">Yesterday</span>
                 </div>
-              </div>
-              <div class="activity d-flex align-center txt-c-mobile">
+              </article>
+              <article class="activity d-flex align-center txt-c-mobile">
                 <img decoding="async" src="img/activity-02.webp" alt="" />
                 <div class="info">
                   <span class="d-block mb-10">Academy</span>
@@ -236,8 +238,8 @@
                   <span class="d-block mb-10">16:05</span>
                   <span class="c-grey">Yesterday</span>
                 </div>
-              </div>
-              <div class="activity d-flex align-center txt-c-mobile">
+              </article>
+              <article class="activity d-flex align-center txt-c-mobile">
                 <img decoding="async" src="img/activity-03.webp" alt="" />
                 <div class="info">
                   <span class="d-block mb-10">Badges</span>
@@ -247,8 +249,8 @@
                   <span class="d-block mb-10">18:05</span>
                   <span class="c-grey">Yesterday</span>
                 </div>
-              </div>
-              <div class="activity d-flex align-center txt-c-mobile">
+              </article>
+              <article class="activity d-flex align-center txt-c-mobile">
                 <img decoding="async" src="img/activity-01.webp" alt="" />
                 <div class="info">
                   <span class="d-block mb-10">Store</span>
@@ -258,12 +260,18 @@
                   <span class="d-block mb-10">12:05</span>
                   <span class="c-grey">Yesterday</span>
                 </div>
-              </div>
-            </div>
+              </article>
+            </section>
           </div>
           <!-- End Other Data -->
         </div>
-      </div>
+      </main>
+      <footer class="demo-note">
+        <p class="m-0 fs-13 c-grey txt-c">
+          Static demo template: the search box, forms, toggles and buttons on this page are layout only, so nothing
+          is sent or saved.
+        </p>
+      </footer>
     </div>
   </body>
 </html>
