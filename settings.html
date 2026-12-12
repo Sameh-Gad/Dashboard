@@ -11,80 +11,82 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&#038;display=swap" rel="stylesheet" />
   </head>
-  <body>
-    <div class="page d-flex">
-      <div class="sidebar bg-white p-20 p-relative">
-        <h3 class="p-relative txt-c mt-0">Elzero</h3>
+  <body class="page d-flex">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <aside class="sidebar bg-white p-20 p-relative">
+      <a class="brand p-relative txt-c mt-0" href="index.html">Elzero</a>
+      <nav aria-label="Main">
         <ul>
           <li>
-            <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="index.html">
-              <i class="fa-regular fa-chart-bar fa-fw"></i>
+            <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="index.html">
+              <i class="fa-regular fa-chart-bar fa-fw" aria-hidden="true"></i>
               <span>Dashboard</span>
             </a>
           </li>
           <li>
-            <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="settings.html">
-              <i class="fa-solid fa-gear fa-fw"></i>
+            <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="settings.html" aria-current="page">
+              <i class="fa-solid fa-gear fa-fw" aria-hidden="true"></i>
               <span>Settings</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="profile.html">
-              <i class="fa-regular fa-user fa-fw"></i>
+              <i class="fa-regular fa-user fa-fw" aria-hidden="true"></i>
               <span>Profile</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="projects.html">
-              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <i class="fa-solid fa-diagram-project fa-fw" aria-hidden="true"></i>
               <span>Projects</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="courses.html">
-              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <i class="fa-solid fa-graduation-cap fa-fw" aria-hidden="true"></i>
               <span>Courses</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="friends.html">
-              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <i class="fa-regular fa-circle-user fa-fw" aria-hidden="true"></i>
               <span>Friends</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="files.html">
-              <i class="fa-regular fa-file fa-fw"></i>
+              <i class="fa-regular fa-file fa-fw" aria-hidden="true"></i>
               <span>Files</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="plans.html">
-              <i class="fa-regular fa-credit-card fa-fw"></i>
+              <i class="fa-regular fa-credit-card fa-fw" aria-hidden="true"></i>
               <span>Plans</span>
             </a>
           </li>
         </ul>
-      </div>
-      <div class="content w-full">
-        <!-- Start Head -->
-        <div class="head bg-white p-15 between-flex">
-          <div class="search p-relative">
-            <input class="p-10" type="search" placeholder="Type A Keyword" />
-          </div>
-          <div class="icons d-flex align-center">
-            <span class="notification p-relative">
-              <i class="fa-regular fa-bell fa-lg"></i>
-            </span>
-            <img decoding="async" src="img/avatar.webp" alt="" />
-          </div>
+      </nav>
+    </aside>
+    <div class="content w-full">
+      <header class="head bg-white p-15 between-flex">
+        <form class="search p-relative" role="search" aria-label="Search the dashboard">
+          <label class="visually-hidden" for="site-search">Search</label>
+          <input class="p-10" id="site-search" type="search" placeholder="Type A Keyword" />
+        </form>
+        <div class="icons d-flex align-center">
+          <span class="notification p-relative" aria-hidden="true">
+            <i class="fa-regular fa-bell fa-lg"></i>
+          </span>
+          <img decoding="async" src="img/avatar.webp" alt="Osama Elzero" width="32" height="32" />
         </div>
-        <!-- End Head -->
-         <h1 class="p-relative">Settings</h1>
+      </header>
+      <main id="main-content">
+        <h1 class="p-relative">Settings</h1>
         <div class="settings-page m-20 d-grid gap-20">
           <!-- Start Settings Box -->
-          <div class="p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Site Control</h2>
+          <section class="p-20 bg-white rad-10" aria-labelledby="site-control-title">
+            <h2 class="mt-0 mb-10" id="site-control-title">Site Control</h2>
             <p class="mt-0 mb-20 c-grey fs-15">Control The Website If There Is Maintenance</p>
             <div class="mb-15 between-flex">
               <div>
@@ -93,17 +95,18 @@
               </div>
               <div>
                 <label>
-                  <input class="toggle-checkbox" type="checkbox" checked />
-                  <div class="toggle-switch"></div>
+                  <input class="toggle-checkbox" type="checkbox" checked aria-label="Website control" />
+                  <span class="toggle-switch" aria-hidden="true"></span>
                 </label>
               </div>
             </div>
-            <textarea class="close-message p-10 rad-6 d-block w-full" placeholder="Close Message Content"></textarea>
-          </div>
+            <label class="visually-hidden" for="close-message">Close message</label>
+            <textarea class="close-message p-10 rad-6 d-block w-full" id="close-message" placeholder="Close Message Content"></textarea>
+          </section>
           <!-- End Settings Box -->
             <!-- Start Settings Box -->
-          <div class="p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">General Info</h2>
+          <section class="p-20 bg-white rad-10" aria-labelledby="general-info-title">
+            <h2 class="mt-0 mb-10" id="general-info-title">General Info</h2>
             <p class="mt-0 mb-20 c-grey fs-15">General Information About Your Account</p>
             <div class="mb-15">
               <label class="fs-14 c-grey d-block mb-10" for="first">First Name</label>
@@ -129,23 +132,23 @@
                 class="email b-none border-ccc p-10 rad-6 w-full mr-10"
                 id="email"
                 type="email"
-                value="o@nn.sa"
+                value="user@example.com"
                 disabled
               />
-              <a class="c-blue" href="#">Change</a>
+              <span class="c-blue">Change</span>
             </div>
-          </div>
+          </section>
           <!-- End Settings Box -->
             <!-- Start Settings Box -->
-          <div class="p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Security Info</h2>
+          <section class="p-20 bg-white rad-10" aria-labelledby="security-info-title">
+            <h2 class="mt-0 mb-10" id="security-info-title">Security Info</h2>
             <p class="mt-0 mb-20 c-grey fs-15">Security Information About Your Account</p>
             <div class="sec-box mb-15 between-flex">
               <div>
                 <span>Password</span>
                 <p class="c-grey mt-5 mb-0 fs-13">Last Change On 25/10/2021</p>
               </div>
-              <a class="button bg-blue c-white btn-shape" href="#">Change</a>
+              <span class="button bg-blue c-white btn-shape">Change</span>
             </div>
             <div class="sec-box mb-15 between-flex">
               <div>
@@ -153,8 +156,8 @@
                 <p class="c-grey mt-5 mb-0 fs-13">Enable/Disable The Feature</p>
               </div>
               <label>
-                <input class="toggle-checkbox" type="checkbox" checked />
-                <div class="toggle-switch"></div>
+                <input class="toggle-checkbox" type="checkbox" checked aria-label="Two-factor authentication" />
+                <span class="toggle-switch" aria-hidden="true"></span>
               </label>
             </div>
             <div class="sec-box between-flex">
@@ -162,35 +165,39 @@
                 <span>Devices</span>
                 <p class="c-grey mt-5 mb-0 fs-13">Check The Login Devices List</p>
               </div>
-              <a class="bg-eee c-black btn-shape" href="#">Devices</a>
+              <span class="bg-eee c-black btn-shape">Devices</span>
             </div>
-          </div>
+          </section>
           <!-- End Settings Box -->
             <!-- Start Settings Box -->
-          <div class="social-boxes p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Social Info</h2>
+          <section class="social-boxes p-20 bg-white rad-10" aria-labelledby="social-info-title">
+            <h2 class="mt-0 mb-10" id="social-info-title">Social Info</h2>
             <p class="mt-0 mb-20 c-grey fs-15">Social Media Information</p>
             <div class="d-flex align-center mb-15">
-              <i class="fa-brands fa-twitter center-flex c-grey"></i>
-              <input class="w-full" type="text" placeholder="Twitter Username" />
+              <i class="fa-brands fa-twitter center-flex c-grey" aria-hidden="true"></i>
+              <label class="visually-hidden" for="social-twitter">Twitter username</label>
+              <input class="w-full" id="social-twitter" type="text" placeholder="Twitter Username" />
             </div>
             <div class="d-flex align-center mb-15">
-              <i class="fa-brands fa-facebook-f center-flex c-grey"></i>
-              <input class="w-full" type="text" placeholder="Facebook Username" />
+              <i class="fa-brands fa-facebook-f center-flex c-grey" aria-hidden="true"></i>
+              <label class="visually-hidden" for="social-facebook">Facebook username</label>
+              <input class="w-full" id="social-facebook" type="text" placeholder="Facebook Username" />
             </div>
             <div class="d-flex align-center mb-15">
-              <i class="fa-brands fa-linkedin center-flex c-grey"></i>
-              <input class="w-full" type="text" placeholder="Linkedin Username" />
+              <i class="fa-brands fa-linkedin center-flex c-grey" aria-hidden="true"></i>
+              <label class="visually-hidden" for="social-linkedin">LinkedIn username</label>
+              <input class="w-full" id="social-linkedin" type="text" placeholder="Linkedin Username" />
             </div>
             <div class="d-flex align-center">
-              <i class="fa-brands fa-youtube center-flex c-grey"></i>
-              <input class="w-full" type="text" placeholder="Youtube Username" />
+              <i class="fa-brands fa-youtube center-flex c-grey" aria-hidden="true"></i>
+              <label class="visually-hidden" for="social-youtube">YouTube username</label>
+              <input class="w-full" id="social-youtube" type="text" placeholder="Youtube Username" />
             </div>
-          </div>
+          </section>
           <!-- End Settings Box -->
             <!-- Start Settings Box -->
-          <div class="widgets-control p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Widgets Control</h2>
+          <section class="widgets-control p-20 bg-white rad-10" aria-labelledby="widgets-control-title">
+            <h2 class="mt-0 mb-10" id="widgets-control-title">Widgets Control</h2>
             <p class="mt-0 mb-20 c-grey fs-15">Show/Hide Widgets</p>
             <div class="control d-flex align-center mb-15">
               <input type="checkbox" id="one" checked />
@@ -216,11 +223,11 @@
               <input type="checkbox" id="six" checked />
               <label for="six">Top Search Items</label>
             </div>
-          </div>
+          </section>
           <!-- End Settings Box -->
            <!-- Start Settings Box -->
-          <div class="backup-control p-20 bg-white rad-10">
-            <h2 class="mt-0 mb-10">Backup Manager</h2>
+          <section class="backup-control p-20 bg-white rad-10" aria-labelledby="backup-manager-title">
+            <h2 class="mt-0 mb-10" id="backup-manager-title">Backup Manager</h2>
             <p class="mt-0 mb-20 c-grey fs-15">Control Backup Time And Location</p>
             <div class="date d-flex align-center mb-15">
               <input type="radio" name="time" id="daily" checked />
@@ -257,10 +264,16 @@
                 </label>
               </div>
             </div>
-          </div>
+          </section>
   <!-- End Settings Box -->
         </div>
-      </div>
-    </div>        
-    </body>
-    </html>
+      </main>
+      <footer class="demo-note">
+        <p class="m-0 fs-13 c-grey txt-c">
+          Static demo template: the search box, forms, toggles and buttons on this page are layout only, so nothing
+          is sent or saved.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
