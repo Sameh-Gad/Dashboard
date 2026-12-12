@@ -7,7 +7,6 @@
   --red-color: #f44336;
   --grey-color: #888;
   --white-color: white;
-  --theE-color: #eee;
   --border-color: #eee;
   --border: 1px solid var(--border-color);
   --main-transition: 0.3s;
@@ -569,7 +568,7 @@ height: 10px;
 }
 @media (max-width: 767px) {.backup-control .servers {flex-wrap: wrap;}}
  .backup-control .servers .server {
-  border: 2px solid #eee;
+  border: 2px solid var(--border-color);
   position: relative;
 } 
 .backup-control .servers input[type="radio"]:checked + .server {
@@ -744,7 +743,6 @@ height: 10px;
 .projects-page .project .team img:nth-child(4) {left: 75px;}
 .projects-page .project .team img:nth-child(5) {left: 100px;}
 .projects-page .project .do {
-  /* justify-content: flex-end; */
   border-top: var(--border);
   padding-top: 15px;
   margin-top: 15px;
@@ -851,12 +849,12 @@ height: 10px;
 /* Start Files Page */
 .files-page {
   flex-direction: row-reverse;
-  align-items: flex-start; /**/
+  align-items: flex-start;
 }
 @media (max-width: 767px) {
   .files-page {
     flex-direction: column;
-    align-items: normal; /**/
+    align-items: normal;
   }
 }
 .files-page .files-stats { min-width: 260px;}
@@ -874,17 +872,6 @@ height: 10px;
   margin: 15px auto 0;
   padding: 10px 15px;
   transition: var(--main-transition);
-}
-.files-page .files-stats .upload:hover {background-color: var(--blue-alt-color);}
-.files-page .files-stats .upload:hover i {animation: go-up 0.8s infinite;}
-@keyframes go-up {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-5px);
-  }
 }
 .files-page .files-content {
 grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
