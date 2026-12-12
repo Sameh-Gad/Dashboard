@@ -1,11 +1,8 @@
-:root {
-  --blue-color: #0075ff;
-  --blue-alt-color: #0d69d5;
-  --orange-color: #f59e0b;
-  --green-color: #22c55e;
-  --red-color: #f44336;
-  --grey-color: #888;
-}
+/*
+  The design tokens (colours, borders, transitions) live in one place only:
+  the :root block at the top of master.css, which loads after this file.
+  Custom properties resolve when they are used, so the order does not matter.
+*/
 /* Start Box */
 .d-flex {
   display: flex;
@@ -229,6 +226,19 @@
   height: 100px;
 }
 /* End Width + Height */
+/* Start Accessibility */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+/* End Accessibility */
 /* Start Components */
 .center-flex {
   display: flex;
