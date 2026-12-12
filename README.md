@@ -6,7 +6,7 @@ A responsive multi-page admin dashboard built with semantic HTML5 and pure CSS3.
 
 ## Project Background
 
-This project is based on the original HTML/CSS project provided by Elzero Web School as part of the course. I used the instructor's project as the starting point and independently modified the visual design and styling. This repository is presented as a course-based adaptation, not as an original project.
+This project is based on an HTML/CSS project provided as part of an HTML and CSS course. I used the course project as the starting point and independently modified the visual design and styling. This repository is presented as a course-based adaptation, not as an original project.
 
 ### What I practiced
 
@@ -16,11 +16,9 @@ This project is based on the original HTML/CSS project provided by Elzero Web Sc
 - A small set of hand-written utility classes
 - Responsive design with media queries
 
-## Screenshots
+## Sample data
 
-![Dashboard overview](https://github.com/user-attachments/assets/28d35621-bd67-47a0-b9c0-a1cb8a68f644)
-
-![Projects page](https://github.com/user-attachments/assets/ff9466ff-5a17-4fe3-aa75-c1d6c7c66683)
+Every person, client, project, file and course on these pages is fictional demo content. Qamar is an invented studio, the names are invented, and nothing here describes a real company, person or brand.
 
 ## Pages
 
@@ -40,7 +38,7 @@ This project is based on the original HTML/CSS project provided by Elzero Web Sc
 - **Responsive layout:** a sidebar layout with Flexbox and CSS Grid widgets, and media queries for smaller screens.
 - **Reusable widgets:** statistic cards, progress bars, tables, ticket statistics, news and task lists, and settings forms.
 - **Utility classes:** a small hand-written helper stylesheet (`framework.css`) for spacing, colours and layout.
-- **Small and dependency free:** open `index.html` and it works.
+- **No build step:** open `index.html` to view the demo. Google Fonts is loaded from the web.
 
 ## Tech stack
 
