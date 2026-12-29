@@ -1,6 +1,6 @@
 # Admin Dashboard Template
 
-A responsive multi-page admin dashboard built with semantic HTML5 and pure CSS3. No framework, no build step.
+A responsive multi-page admin dashboard built with semantic HTML5 and SCSS compiled to CSS3. No CSS framework.
 
 **Live demo:** [dashboard-five-henna-41.vercel.app](https://dashboard-five-henna-41.vercel.app/)
 
@@ -38,11 +38,11 @@ Every person, client, project, file and course on these pages is fictional demo 
 - **Responsive layout:** a sidebar layout with Flexbox and CSS Grid widgets, and media queries for smaller screens.
 - **Reusable widgets:** statistic cards, progress bars, tables, ticket statistics, news and task lists, and settings forms.
 - **Utility classes:** a small hand-written helper stylesheet (`framework.css`) for spacing, colours and layout.
-- **No build step:** open `index.html` to view the demo. Google Fonts is loaded from the web.
+- **No build step to view:** open `index.html` to view the demo. Google Fonts is loaded from the web.
 
 ## Tech stack
 
-HTML5 · CSS3 (custom properties, Flexbox, Grid, media queries) · Font Awesome · Google Fonts (Open Sans)
+HTML5 · SCSS (variables, mixins, partials) compiled to CSS3 ( Flexbox, Grid, media queries) · Font Awesome · Google Fonts (Open Sans)
 
 ## Run locally
 
@@ -65,4 +65,23 @@ Dashboard/
 │   └── master.css      # page and component styles
 ├── img/                # images
 └── webfonts/           # Font Awesome font files
+```
+
+## Styles (SCSS)
+
+Styles are authored in SCSS under `scss/` and compiled to `css/framework.css and css/master.css`, which is
+committed so the page works as-is (including on GitHub Pages):
+
+- `scss/_variables.scss` — design tokens (`$variables`, converted from the
+  original CSS custom properties)
+- `scss/_mixins.scss` — `below()` / `above()` breakpoint mixins and a
+  `flex-center` mixin
+- `scss/_framework.scss and _master.scss` — the styles, loaded with `@use`
+- `scss/framework.scss and master.scss` — entry point
+
+To rebuild after editing the SCSS:
+
+```bash
+npm install
+npm run build
 ```
