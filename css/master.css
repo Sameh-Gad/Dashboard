@@ -171,7 +171,7 @@ ol {
   content: "\f002";
   font-weight: 900;
   position: absolute;
-  color: #888;
+  color: #6b6b6b;
   left: 15px;
   top: 50%;
   transform: translateY(-50%);
@@ -716,7 +716,7 @@ ol {
   content: "";
   width: 14px;
   height: 14px;
-  border: 2px solid #888;
+  border: 2px solid #6b6b6b;
 }
 
 .widgets-control .control label:hover::before {
@@ -768,7 +768,7 @@ ol {
   margin-top: -11px;
   width: 18px;
   height: 18px;
-  border: 2px solid #888;
+  border: 2px solid #6b6b6b;
   border-radius: 50%;
 }
 
