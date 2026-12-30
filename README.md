@@ -10,7 +10,7 @@ This project is based on an HTML/CSS project provided as part of an HTML and CSS
 
 ### What I practiced
 
-- Semantic HTML5 across a multi-page layout
+- Semantic HTML5 across a multi-page layout, with `nav`, `main` and `header` landmarks on every page
 - A sidebar layout built with Flexbox and CSS Grid
 - Reusable CSS components such as cards, progress bars, tables and forms
 - A small set of hand-written utility classes
@@ -39,6 +39,16 @@ Every person, client, project, file and course on these pages is fictional demo 
 - **Reusable widgets:** statistic cards, progress bars, tables, ticket statistics, news and task lists, and settings forms.
 - **Utility classes:** a small hand-written helper stylesheet (`framework.css`) for spacing, colours and layout.
 - **No build step to view:** open `index.html` to view the demo. Google Fonts is loaded from the web.
+
+## Accessibility
+
+- **Landmarks:** every page has `nav` for the sidebar, `main` for the content and `header` for the top bar, plus a skip link.
+- **Keyboard:** a `:focus-visible` ring everywhere, the settings and profile switches stay in the tab order (visually hidden, not `display:none`), and the wide projects table is a focusable scroll region.
+- **Forms:** the search field, the quick-draft fields, the close-message box and the social username fields all have accessible names.
+- **Structure:** one `h1` per page, then `h2`/`h3` with no skipped levels; the sidebar brand is a link, not a heading above the `h1`.
+- **Links:** project-team avatars are plain initials, not dead links, so there are no empty tab stops.
+
+Known limitations, left alone on purpose: white text on the blue, orange and green chips is below AA, which is a palette decision rather than a bug.
 
 ## Tech stack
 
