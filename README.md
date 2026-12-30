@@ -1,12 +1,12 @@
 # Admin Dashboard Template
 
-A responsive multi-page admin dashboard built with semantic HTML5 and pure CSS3. No framework, no build step.
+A responsive multi-page admin dashboard built with semantic HTML5 and SCSS compiled to CSS3. No CSS framework.
 
 **Live demo:** [dashboard-five-henna-41.vercel.app](https://dashboard-five-henna-41.vercel.app/)
 
 ## Project Background
 
-This project is based on the original HTML/CSS project provided by Elzero Web School as part of the course. I used the instructor's project as the starting point and independently modified the visual design and styling. This repository is presented as a course-based adaptation, not as an original project.
+This project is based on an HTML/CSS project provided as part of an HTML and CSS course. I used the course project as the starting point and independently modified the visual design and styling. This repository is presented as a course-based adaptation, not as an original project.
 
 ### What I practiced
 
@@ -16,11 +16,9 @@ This project is based on the original HTML/CSS project provided by Elzero Web Sc
 - A small set of hand-written utility classes
 - Responsive design with media queries
 
-## Screenshots
+## Sample data
 
-![Dashboard overview](https://github.com/user-attachments/assets/28d35621-bd67-47a0-b9c0-a1cb8a68f644)
-
-![Projects page](https://github.com/user-attachments/assets/ff9466ff-5a17-4fe3-aa75-c1d6c7c66683)
+Every person, client, project, file and course on these pages is fictional demo content. Qamar is an invented studio, the names are invented, and nothing here describes a real company, person or brand.
 
 ## Pages
 
@@ -40,23 +38,21 @@ This project is based on the original HTML/CSS project provided by Elzero Web Sc
 - **Responsive layout:** a sidebar layout with Flexbox and CSS Grid widgets, and media queries for smaller screens.
 - **Reusable widgets:** statistic cards, progress bars, tables, ticket statistics, news and task lists, and settings forms.
 - **Utility classes:** a small hand-written helper stylesheet (`framework.css`) for spacing, colours and layout.
-- **Small and dependency free:** open `index.html` and it works.
+- **No build step to view:** open `index.html` to view the demo. Google Fonts is loaded from the web.
 
 ## Accessibility
 
-Checked with axe-core on all eight pages, plus a keyboard-only pass and a screen-size pass at 375 / 768 / 1024 px.
-
-- **Landmarks:** every page has `nav` for the sidebar, `main` for the content and `header` for the top bar.
+- **Landmarks:** every page has `nav` for the sidebar, `main` for the content and `header` for the top bar, plus a skip link.
 - **Keyboard:** a `:focus-visible` ring everywhere, the settings and profile switches stay in the tab order (visually hidden, not `display:none`), and the wide projects table is a focusable scroll region.
 - **Forms:** the search field, the quick-draft fields, the close-message box and the social username fields all have accessible names.
-- **Structure:** one `h1` per page, then `h2`/`h3` with no skipped levels; the sidebar brand is no longer a heading above the `h1`.
-- **Links:** the 33 empty project-team links that went nowhere were removed, which also removed 33 dead tab stops.
+- **Structure:** one `h1` per page, then `h2`/`h3` with no skipped levels; the sidebar brand is a link, not a heading above the `h1`.
+- **Links:** project-team avatars are plain initials, not dead links, so there are no empty tab stops.
 
 Known limitations, left alone on purpose: white text on the blue, orange and green chips is below AA, which is a palette decision rather than a bug.
 
 ## Tech stack
 
-HTML5 · CSS3 (custom properties, Flexbox, Grid, media queries) · Font Awesome · Google Fonts (Open Sans)
+HTML5 · SCSS (variables, mixins, partials) compiled to CSS3 ( Flexbox, Grid, media queries) · Font Awesome · Google Fonts (Open Sans)
 
 ## Run locally
 
@@ -79,4 +75,23 @@ Dashboard/
 │   └── master.css      # page and component styles
 ├── img/                # images
 └── webfonts/           # Font Awesome font files
+```
+
+## Styles (SCSS)
+
+Styles are authored in SCSS under `scss/` and compiled to `css/framework.css and css/master.css`, which is
+committed so the page works as-is (including on GitHub Pages):
+
+- `scss/_variables.scss` — design tokens (`$variables`, converted from the
+  original CSS custom properties)
+- `scss/_mixins.scss` — `below()` / `above()` breakpoint mixins and a
+  `flex-center` mixin
+- `scss/_framework.scss and _master.scss` — the styles, loaded with `@use`
+- `scss/framework.scss and master.scss` — entry point
+
+To rebuild after editing the SCSS:
+
+```bash
+npm install
+npm run build
 ```

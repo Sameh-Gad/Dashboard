@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Friends</title>
+    <title>Friends | Qamar</title>
     <link rel="stylesheet" href="css/all.min.css" />
     <link rel="stylesheet" href="css/framework.css" />
     <link rel="stylesheet" href="css/master.css" />
@@ -12,88 +12,84 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&#038;display=swap" rel="stylesheet" />
   </head>
-  <body>
-    <div class="page d-flex">
-      <nav class="sidebar bg-white p-20 p-relative" aria-label="Main navigation">
-        <div class="brand p-relative txt-c mt-0">Elzero</div>
+  <body class="page d-flex">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <aside class="sidebar bg-white p-20 p-relative">
+      <a class="brand p-relative txt-c mt-0" href="index.html">Qamar</a>
+      <nav aria-label="Main">
         <ul>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="index.html">
-              <i class="fa-regular fa-chart-bar fa-fw"></i>
+              <i class="fa-regular fa-chart-bar fa-fw" aria-hidden="true"></i>
               <span>Dashboard</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="settings.html">
-              <i class="fa-solid fa-gear fa-fw"></i>
+              <i class="fa-solid fa-gear fa-fw" aria-hidden="true"></i>
               <span>Settings</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="profile.html">
-              <i class="fa-regular fa-user fa-fw"></i>
+              <i class="fa-regular fa-user fa-fw" aria-hidden="true"></i>
               <span>Profile</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="projects.html">
-              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <i class="fa-solid fa-diagram-project fa-fw" aria-hidden="true"></i>
               <span>Projects</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="courses.html">
-              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <i class="fa-solid fa-graduation-cap fa-fw" aria-hidden="true"></i>
               <span>Courses</span>
             </a>
           </li>
           <li>
-            <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="friends.html">
-              <i class="fa-regular fa-circle-user fa-fw"></i>
+            <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="friends.html" aria-current="page">
+              <i class="fa-regular fa-circle-user fa-fw" aria-hidden="true"></i>
               <span>Friends</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="files.html">
-              <i class="fa-regular fa-file fa-fw"></i>
+              <i class="fa-regular fa-file fa-fw" aria-hidden="true"></i>
               <span>Files</span>
             </a>
           </li>
           <li>
             <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="plans.html">
-              <i class="fa-regular fa-credit-card fa-fw"></i>
+              <i class="fa-regular fa-credit-card fa-fw" aria-hidden="true"></i>
               <span>Plans</span>
             </a>
           </li>
         </ul>
       </nav>
-      <main class="content w-full">
-        <!-- Start Head -->
-        <header class="head bg-white p-15 between-flex">
-          <div class="search p-relative">
-            <label class="sr-only" for="site-search">Search the dashboard</label>
-            <input class="p-10" type="search" id="site-search" placeholder="Type A Keyword" />
-          </div>
-          <div class="icons d-flex align-center">
-            <span class="notification p-relative">
-              <i class="fa-regular fa-bell fa-lg"></i>
-            </span>
-            <img decoding="async" src="img/avatar.webp" alt="" />
-          </div>
-        </header>
-        <!-- End Head -->
+    </aside>
+    <div class="content w-full">
+      <header class="head bg-white p-15 between-flex">
+        <form class="search p-relative" role="search" aria-label="Search the dashboard">
+          <label class="visually-hidden" for="site-search">Search</label>
+          <input class="p-10" id="site-search" type="search" placeholder="Type A Keyword" />
+        </form>
+        <div class="icons d-flex align-center">
+          <span class="notification p-relative" aria-hidden="true">
+            <i class="fa-regular fa-bell fa-lg"></i>
+          </span>
+          <img decoding="async" src="img/avatar.webp" alt="Karim Adel" width="32" height="32" />
+        </div>
+      </header>
+      <main id="main-content">
         <h1 class="p-relative">Friends</h1>
-        <h2 class="sr-only">All friends</h2>
         <div class="friends-page d-grid m-20 gap-20">
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h3 class="m-0">Ahmed Nasser</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">JavaScript Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23285d70%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3ESF%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Salma Fouad</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Product Designer</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -108,25 +104,20 @@
                 <i class="fa-regular fa-newspaper fa-fw"></i>
                 <span>25 Articles</span>
               </div>
-              <span class="vip fw-bold c-orange">VIP</span>
+              <span class="vip fw-bold c-orange" aria-hidden="true">VIP</span>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 02/10/2021</span>
+              <span class="c-grey">Joined 15/01/2024</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="#">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h3 class="m-0">Omar Fathy</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Cloud Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23664b90%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3EYR%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Youssef Rashad</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Backend Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -143,22 +134,17 @@
               </div>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 02/08/2020</span>
+              <span class="c-grey">Joined 05/04/2024</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h3 class="m-0">Omar Ahmed</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Mobile Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%238c3d60%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3EDK%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Dina Kamel</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Content Lead</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -175,22 +161,17 @@
               </div>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 02/06/2020</span>
+              <span class="c-grey">Joined 25/06/2024</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h3 class="m-0">Shady Nabil</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Back-End Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%232e6c4c%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3EHS%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Hany Sobhy</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">QA Engineer</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -207,22 +188,17 @@
               </div>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 28/06/2020</span>
+              <span class="c-grey">Joined 14/09/2024</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h3 class="m-0">Mohamed Ibrahim</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Algorithm Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23865622%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3EMT%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Mai Tarek</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Project Manager</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -239,22 +215,17 @@
               </div>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 28/08/2020</span>
+              <span class="c-grey">Joined 04/12/2024</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h3 class="m-0">Amr Hendawy</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Back-End Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23395d9b%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3ETS%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Tarek Sabry</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">DevOps Engineer</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -271,22 +242,17 @@
               </div>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 28/06/2020</span>
+              <span class="c-grey">Joined 23/02/2025</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h3 class="m-0">Mahmoud Adel</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Cloud Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%239b4141%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3EAM%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Aya Mostafa</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Frontend Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -303,22 +269,17 @@
               </div>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 02/08/2020</span>
+              <span class="c-grey">Joined 15/05/2025</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h3 class="m-0">Ahmed Abuzaid</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Content Creator</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%2346616a%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3ESW%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Sherif Wagdy</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Mobile Developer</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -336,22 +297,17 @@
               <span class="vip fw-bold c-orange">Vip</span>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 28/08/2020</span>
+              <span class="c-grey">Joined 04/08/2025</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-01.webp" alt="" />
-              <h3 class="m-0">Gareeb Elshiekh</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">JavaScript Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23624888%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3ERF%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Rania Fahmy</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Data Analyst</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -369,22 +325,17 @@
               <span class="vip fw-bold c-orange">Vip</span>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 02/10/2020</span>
+              <span class="c-grey">Joined 24/10/2025</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
-          <div class="friend bg-white rad-6 p-20 p-relative">
-            <div class="contact">
-              <i class="fa-solid fa-phone"></i>
-              <i class="fa-regular fa-envelope"></i>
-            </div>
+          </article>
+          <article class="friend bg-white rad-6 p-20 p-relative">
             <div class="txt-c">
-              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="img/friend-02.webp" alt="" />
-              <h3 class="m-0">Hamza</h3>
-              <p class="c-grey fs-13 mt-5 mb-0">Front-End Developer</p>
+              <img decoding="async" class="rad-half mt-10 mb-10 w-100 h-100" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%2332634f%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2235%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2224%22%20fill%3D%22white%22%3EBH%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" />
+              <h2 class="m-0">Basel Hamed</h2>
+              <p class="c-grey fs-13 mt-5 mb-0">Support Lead</p>
             </div>
             <div class="icons fs-14 p-relative">
               <div class="mb-10">
@@ -401,15 +352,20 @@
               </div>
             </div>
             <div class="info between-flex fs-13">
-              <span class="c-grey">Joined 02/06/2020</span>
+              <span class="c-grey">Joined 13/01/2026</span>
               <div>
-                <a class="bg-blue c-white btn-shape" href="profile.html">Profile</a>
-                <a class="bg-red c-white btn-shape" href="">Remove</a>
+                <span class="fs-13 c-grey">Demo contact</span>
               </div>
             </div>
-          </div>
+          </article>
         </div>
       </main>
+      <footer class="demo-note">
+        <p class="m-0 fs-13 c-grey txt-c">
+          Static demo template: the search box, forms, toggles and buttons on this page are layout only, so nothing
+          is sent or saved.
+        </p>
+      </footer>
     </div>
   </body>
 </html>
